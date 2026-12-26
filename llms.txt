@@ -6,6 +6,6 @@
 
 - [Startseite](https://fbl-nh.de/): Vorstellung der FBL, Kandidatinnen und Kandidaten für Gemeinderat und Ortsrat
 - [Aktuelles](https://fbl-nh.de/aktuelles.html): Nachrichten der FBL
-- [Wahlprogramm](https://fbl-nh.de/wahlprogramm.html): Wahlprogramm der FBL zur Kommunalwahl 2021
+- [Wahlprogramm](https://fbl-nh.de/wahlprogramm.html): Wahlprogramm der FBL zur Kommunalwahl 2026
 - [Impressum](https://fbl-nh.de/impressum.html)
 - [Datenschutz](https://fbl-nh.de/datenschutz.html)
