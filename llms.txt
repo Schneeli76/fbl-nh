@@ -1,0 +1,11 @@
+# Freie Bürgerliste Nörten-Hardenberg (FBL)
+
+> Webseite der Freien Bürgerliste Nörten-Hardenberg, einer unabhängigen Wählergemeinschaft in Nörten-Hardenberg (Landkreis Northeim, Niedersachsen). Sie trat zur Kommunalwahl am 13. September 2026 für Gemeinderat und Ortsrat an.
+
+## Seiten
+
+- [Startseite](https://fbl-nh.de/): Vorstellung der FBL, Kandidatinnen und Kandidaten für Gemeinderat und Ortsrat
+- [Aktuelles](https://fbl-nh.de/aktuelles.html): Nachrichten der FBL
+- [Wahlprogramm](https://fbl-nh.de/wahlprogramm.html): Wahlprogramm der FBL zur Kommunalwahl 2021
+- [Impressum](https://fbl-nh.de/impressum.html)
+- [Datenschutz](https://fbl-nh.de/datenschutz.html)
